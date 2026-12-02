@@ -8,7 +8,7 @@ Sanvi Antani
 #include <stdio.h>
 int main()
 {
-    int totalseconds = 8500;
+    int totalseconds = 20000;
     int originalseconds = totalseconds;
     int hours, minutes, seconds;
     hours = totalseconds / 3600;
